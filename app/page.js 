@@ -1,0 +1,15 @@
+export default function Home() {
+  return (
+    <main>
+      <h1>Welcome to HOSHtech 3.0</h1>
+      <p>Building Smarter Digital Experiences.</p>
+
+      <section>
+        <h2>Our Services</h2>
+        <p>Technology solutions for individuals and businesses.</p>
+      </section>
+
+      <button>Get Started</button>
+    </main>
+  );
+}
